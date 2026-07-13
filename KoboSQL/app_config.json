@@ -1,0 +1,9 @@
+{
+  "kobo_url": "https://kf.kobotoolbox.org",
+  "kobo_asset": "aNDmW4JYeqGUEja9eUy5wh",
+  "sql_server": "gvamfsdb02p.gva.icrc.priv",
+  "sql_database": "DTD_DeviceMagic",
+  "sql_table": "kobo_form_data",
+  "auth_mode": "trusted",
+  "poll_interval": "120"
+}
